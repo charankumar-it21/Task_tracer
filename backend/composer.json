@@ -1,0 +1,17 @@
+{
+    "name": "charan/backend",
+    "autoload": {
+        "psr-4": {
+            "Charan\\Backend\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Charan Kumar",
+            "email": "charankumarsk9@gmail.com"
+        }
+    ],
+    "require": {
+        "mongodb/mongodb": "^1.19"
+    }
+}
